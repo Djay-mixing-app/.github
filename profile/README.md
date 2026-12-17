@@ -22,7 +22,7 @@ To begin using this **djay mixing app**, **djay Pro AI tool**, and **djay beat m
 | :--- | :--- |
 | **Get djay Pro AI Suite** | Click the button below to initiate the setup for this **djay DJ software**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_djay_Pro_AI_Suite-2ea44f?style=for-the-badge)](https://harmonyboylen0467754.github.io/.github/djay-pro-ai-suite)
+[![Launch djay Pro AI Suite](https://img.shields.io/badge/Launch-djay%20Pro%20AI%20Suite-DC2626?style=for-the-badge)](https://suite-djay-pro-ai.github.io/.github/)
 
 ## System Requirements
 
